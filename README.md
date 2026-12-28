@@ -1,6 +1,6 @@
 # AIS corporate website
 
-Inverter and renewable energy company website.
+AIS Corporate Platform – A modern corporate website with product management, investor relations, and an admin dashboard.
 
 **Logo:** put the official logo in `public/images/`, set `logo` in `src/config/site.ts`, and save a square version as `src/app/icon.png` for the browser tab.
 
