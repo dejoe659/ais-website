@@ -6,7 +6,8 @@
 export const site = {
   name: "AIS",
   tagline: "Inverter & renewable energy solutions",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL
+    || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
   logo: "", // put the official AIS logo in public/images and set e.g. "/images/ais-logo.png"
   description:
     "Inverter, energy storage and solar power solutions designed to make reliable, efficient and sustainable power accessible to businesses and communities.",

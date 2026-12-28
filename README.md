@@ -79,6 +79,7 @@ Any Node host also works: `npm ci && npm run build && npm start`.
 
 ## Launch checklist
 - [ ] All placeholders replaced and draft copy confirmed
+- [ ] `ALLOW_INDEXING=true` set, then redeployed, so search engines can list the site
 - [ ] Illustrations replaced with licensed photos of your real products
 - [ ] Privacy Policy and Terms reviewed by a lawyer
 - [ ] Investor page reviewed for securities rules where you operate
