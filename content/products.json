@@ -1,0 +1,554 @@
+[
+  {
+    "slug": "solar-inverter-model",
+    "name": "[Solar Inverter Model]",
+    "category": "solar-inverters",
+    "images": [
+      "/images/inverter.svg",
+      "/images/inverter-installation.svg"
+    ],
+    "summary": "A string inverter for turning rooftop or ground-mounted solar generation into usable power.",
+    "overview": [
+      "A string inverter for turning rooftop or ground-mounted solar generation into usable power.",
+      "[Add two or three sentences on what makes this product distinctive, using confirmed information only.]"
+    ],
+    "specifications": [
+      {
+        "label": "Rated AC output",
+        "value": "[0] kW"
+      },
+      {
+        "label": "Maximum PV input",
+        "value": "[0] kWp"
+      },
+      {
+        "label": "Peak efficiency",
+        "value": "[00.0] %"
+      },
+      {
+        "label": "MPPT trackers",
+        "value": "[0]"
+      },
+      {
+        "label": "Ingress protection",
+        "value": "[IP rating]"
+      },
+      {
+        "label": "Warranty",
+        "value": "[0] years"
+      }
+    ],
+    "features": [
+      {
+        "title": "Maximum power point tracking",
+        "text": "Follows changing sunlight to draw the most from the array."
+      },
+      {
+        "title": "Remote monitoring",
+        "text": "View generation and faults from a phone or browser."
+      },
+      {
+        "title": "Built-in protection",
+        "text": "Guards against common electrical faults."
+      }
+    ],
+    "applications": [
+      "Homes",
+      "Small businesses",
+      "Schools and public buildings"
+    ],
+    "downloads": [
+      {
+        "name": "Product brochure",
+        "url": ""
+      },
+      {
+        "name": "Technical datasheet",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "slug": "hybrid-inverter-model",
+    "name": "[Hybrid Inverter Model]",
+    "category": "hybrid-inverters",
+    "images": [
+      "/images/inverter.svg",
+      "/images/inverter-installation.svg"
+    ],
+    "summary": "One unit that coordinates solar, batteries and the grid, keeping essential loads supplied.",
+    "overview": [
+      "One unit that coordinates solar, batteries and the grid, keeping essential loads supplied.",
+      "[Add two or three sentences on what makes this product distinctive, using confirmed information only.]"
+    ],
+    "specifications": [
+      {
+        "label": "Rated AC output",
+        "value": "[0] kW"
+      },
+      {
+        "label": "Battery voltage",
+        "value": "[00] V"
+      },
+      {
+        "label": "Maximum charge current",
+        "value": "[000] A"
+      },
+      {
+        "label": "Transfer time",
+        "value": "[00] ms"
+      },
+      {
+        "label": "Parallel units",
+        "value": "Up to [0]"
+      },
+      {
+        "label": "Warranty",
+        "value": "[0] years"
+      }
+    ],
+    "features": [
+      {
+        "title": "Automatic source switching",
+        "text": "Moves between solar, battery and grid as conditions change."
+      },
+      {
+        "title": "Battery backup",
+        "text": "Keeps selected circuits running during outages."
+      },
+      {
+        "title": "Programmable priorities",
+        "text": "Choose whether to favour self-use, backup or tariff savings."
+      }
+    ],
+    "applications": [
+      "Homes",
+      "Offices",
+      "Clinics and retail"
+    ],
+    "downloads": [
+      {
+        "name": "Product brochure",
+        "url": ""
+      },
+      {
+        "name": "Technical datasheet",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "slug": "off-grid-inverter-model",
+    "name": "[Off-Grid Inverter Model]",
+    "category": "off-grid-inverters",
+    "images": [
+      "/images/inverter.svg",
+      "/images/inverter-installation.svg"
+    ],
+    "summary": "A standalone inverter-charger for locations without a dependable utility connection.",
+    "overview": [
+      "A standalone inverter-charger for locations without a dependable utility connection.",
+      "[Add two or three sentences on what makes this product distinctive, using confirmed information only.]"
+    ],
+    "specifications": [
+      {
+        "label": "Rated output",
+        "value": "[0] kVA"
+      },
+      {
+        "label": "Surge capacity",
+        "value": "[0] kVA"
+      },
+      {
+        "label": "Battery voltage",
+        "value": "[00] V"
+      },
+      {
+        "label": "Charge controller",
+        "value": "[Type and rating]"
+      },
+      {
+        "label": "Waveform",
+        "value": "[Output waveform]"
+      },
+      {
+        "label": "Warranty",
+        "value": "[0] years"
+      }
+    ],
+    "features": [
+      {
+        "title": "Integrated charging",
+        "text": "Charges the battery bank from solar or a generator."
+      },
+      {
+        "title": "Generator support",
+        "text": "Works alongside a backup generator for long cloudy periods."
+      },
+      {
+        "title": "Surge handling",
+        "text": "Designed to start motor-driven equipment."
+      }
+    ],
+    "applications": [
+      "Rural homes",
+      "Farms and irrigation",
+      "Telecom and remote sites"
+    ],
+    "downloads": [
+      {
+        "name": "Product brochure",
+        "url": ""
+      },
+      {
+        "name": "Technical datasheet",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "slug": "grid-tied-inverter-model",
+    "name": "[Grid-Tied Inverter Model]",
+    "category": "grid-tied-inverters",
+    "images": [
+      "/images/inverter.svg",
+      "/images/inverter-installation.svg"
+    ],
+    "summary": "A grid-synchronised inverter for reducing bought-in energy with solar generation.",
+    "overview": [
+      "A grid-synchronised inverter for reducing bought-in energy with solar generation.",
+      "[Add two or three sentences on what makes this product distinctive, using confirmed information only.]"
+    ],
+    "specifications": [
+      {
+        "label": "Rated AC output",
+        "value": "[00] kW"
+      },
+      {
+        "label": "Grid connection",
+        "value": "[Single / three phase]"
+      },
+      {
+        "label": "Peak efficiency",
+        "value": "[00.0] %"
+      },
+      {
+        "label": "MPPT trackers",
+        "value": "[0]"
+      },
+      {
+        "label": "Grid standards",
+        "value": "[Applicable standards]"
+      },
+      {
+        "label": "Warranty",
+        "value": "[0] years"
+      }
+    ],
+    "features": [
+      {
+        "title": "Grid synchronisation",
+        "text": "Matches utility voltage and frequency."
+      },
+      {
+        "title": "Anti-islanding",
+        "text": "Disconnects during a grid outage to protect line workers."
+      },
+      {
+        "title": "Export control",
+        "text": "Can limit power sent to the grid where rules require it."
+      }
+    ],
+    "applications": [
+      "Commercial rooftops",
+      "Factories",
+      "Solar farms"
+    ],
+    "downloads": [
+      {
+        "name": "Product brochure",
+        "url": ""
+      },
+      {
+        "name": "Technical datasheet",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "slug": "battery-storage-system-model",
+    "name": "[Storage System Model]",
+    "category": "battery-energy-storage-systems",
+    "images": [
+      "/images/storage.svg",
+      "/images/storage-installation.svg"
+    ],
+    "summary": "A cabinet-based energy storage system for larger sites that need resilience and load control.",
+    "overview": [
+      "A cabinet-based energy storage system for larger sites that need resilience and load control.",
+      "[Add two or three sentences on what makes this product distinctive, using confirmed information only.]"
+    ],
+    "specifications": [
+      {
+        "label": "Usable capacity",
+        "value": "[000] kWh"
+      },
+      {
+        "label": "Rated power",
+        "value": "[000] kW"
+      },
+      {
+        "label": "Cell chemistry",
+        "value": "[Chemistry]"
+      },
+      {
+        "label": "Cooling",
+        "value": "[Cooling method]"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "[00] to [00] °C"
+      },
+      {
+        "label": "Warranty",
+        "value": "[0] years"
+      }
+    ],
+    "features": [
+      {
+        "title": "Peak shaving",
+        "text": "Discharges during high demand to reduce peak charges."
+      },
+      {
+        "title": "Backup supply",
+        "text": "Supports critical loads when the grid fails."
+      },
+      {
+        "title": "Modular expansion",
+        "text": "Add capacity as requirements grow."
+      }
+    ],
+    "applications": [
+      "Industry",
+      "Commercial property",
+      "Mini-grids"
+    ],
+    "downloads": [
+      {
+        "name": "Product brochure",
+        "url": ""
+      },
+      {
+        "name": "Technical datasheet",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "slug": "lithium-battery-model",
+    "name": "[Lithium Battery Model]",
+    "category": "lithium-batteries",
+    "images": [
+      "/images/battery.svg",
+      "/images/battery-installation.svg"
+    ],
+    "summary": "A compact lithium battery module for backup power and daily solar cycling.",
+    "overview": [
+      "A compact lithium battery module for backup power and daily solar cycling.",
+      "[Add two or three sentences on what makes this product distinctive, using confirmed information only.]"
+    ],
+    "specifications": [
+      {
+        "label": "Nominal capacity",
+        "value": "[0.0] kWh"
+      },
+      {
+        "label": "Nominal voltage",
+        "value": "[00.0] V"
+      },
+      {
+        "label": "Cycle life",
+        "value": "[0,000] cycles"
+      },
+      {
+        "label": "Depth of discharge",
+        "value": "[00] %"
+      },
+      {
+        "label": "Communication",
+        "value": "[CAN / RS485]"
+      },
+      {
+        "label": "Warranty",
+        "value": "[0] years"
+      }
+    ],
+    "features": [
+      {
+        "title": "Battery management system",
+        "text": "Monitors cells and protects against misuse."
+      },
+      {
+        "title": "Stackable design",
+        "text": "Combine modules to increase capacity."
+      },
+      {
+        "title": "Low routine maintenance",
+        "text": "No electrolyte top-ups."
+      }
+    ],
+    "applications": [
+      "Homes",
+      "Small offices",
+      "Telecom backup"
+    ],
+    "downloads": [
+      {
+        "name": "Product brochure",
+        "url": ""
+      },
+      {
+        "name": "Technical datasheet",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "slug": "solar-power-system-package",
+    "name": "[Solar Power System Package]",
+    "category": "solar-power-systems",
+    "images": [
+      "/images/solar.svg",
+      "/images/solar-installation.svg"
+    ],
+    "summary": "A matched package of panels, inverter, storage and protection, sized to the site.",
+    "overview": [
+      "A matched package of panels, inverter, storage and protection, sized to the site.",
+      "[Add two or three sentences on what makes this product distinctive, using confirmed information only.]"
+    ],
+    "specifications": [
+      {
+        "label": "Array size",
+        "value": "[0] kWp"
+      },
+      {
+        "label": "Inverter rating",
+        "value": "[0] kW"
+      },
+      {
+        "label": "Storage",
+        "value": "[0] kWh"
+      },
+      {
+        "label": "Module type",
+        "value": "[Panel type]"
+      },
+      {
+        "label": "Mounting",
+        "value": "[Roof / ground]"
+      },
+      {
+        "label": "Warranty",
+        "value": "[Terms]"
+      }
+    ],
+    "features": [
+      {
+        "title": "Sized to your load",
+        "text": "Designed around measured or estimated consumption."
+      },
+      {
+        "title": "Compatible components",
+        "text": "Equipment selected to work together."
+      },
+      {
+        "title": "Room to grow",
+        "text": "Plan for later panels or batteries."
+      }
+    ],
+    "applications": [
+      "Homes",
+      "Businesses",
+      "Community facilities"
+    ],
+    "downloads": [
+      {
+        "name": "Product brochure",
+        "url": ""
+      },
+      {
+        "name": "Technical datasheet",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "slug": "energy-management-platform",
+    "name": "[Energy Management Platform]",
+    "category": "energy-management-solutions",
+    "images": [
+      "/images/monitor.svg",
+      "/images/monitor-installation.svg"
+    ],
+    "summary": "Software and metering that show where energy goes and help control it.",
+    "overview": [
+      "Software and metering that show where energy goes and help control it.",
+      "[Add two or three sentences on what makes this product distinctive, using confirmed information only.]"
+    ],
+    "specifications": [
+      {
+        "label": "Deployment",
+        "value": "[Cloud / on-site]"
+      },
+      {
+        "label": "Supported devices",
+        "value": "[Device list]"
+      },
+      {
+        "label": "Data interval",
+        "value": "[00] seconds"
+      },
+      {
+        "label": "Connectivity",
+        "value": "[Wi-Fi / Ethernet / 4G]"
+      },
+      {
+        "label": "Integrations",
+        "value": "[Protocols]"
+      },
+      {
+        "label": "Licence",
+        "value": "[Licence terms]"
+      }
+    ],
+    "features": [
+      {
+        "title": "Live dashboard",
+        "text": "See generation, storage and consumption together."
+      },
+      {
+        "title": "Alerts",
+        "text": "Be told when equipment needs attention."
+      },
+      {
+        "title": "Reports",
+        "text": "Track energy use over time."
+      }
+    ],
+    "applications": [
+      "Multi-site businesses",
+      "Facility managers",
+      "Installers"
+    ],
+    "downloads": [
+      {
+        "name": "Product brochure",
+        "url": ""
+      },
+      {
+        "name": "Technical datasheet",
+        "url": ""
+      }
+    ]
+  }
+]

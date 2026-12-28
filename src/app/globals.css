@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #081a34;
+  --color-electric: #1466d8;
+  --color-sky: #6cb6ff;
+  --color-leaf: #17915c;
+  --color-mist: #f3f6fa;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Manrope Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-slate-700 antialiased; }
+  h1, h2, h3 { @apply font-display text-balance tracking-tight text-navy; }
+  section[id], div[id] { scroll-margin-top: 6rem; }
+  :focus-visible { outline: 3px solid var(--color-sky); outline-offset: 2px; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .section { @apply py-20 sm:py-28; }
+  .eyebrow { @apply mb-3 text-sm font-bold uppercase tracking-[0.16em] text-leaf; }
+  .h2 { @apply text-3xl font-extrabold sm:text-4xl lg:text-5xl; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors disabled:opacity-60; }
+  .btn-primary { @apply bg-electric text-white hover:bg-[#0f52b0]; }
+  .btn-outline { @apply border border-slate-300 text-navy hover:border-navy; }
+  .btn-light { @apply border border-white/40 text-white hover:bg-white/10; }
+  .card { @apply rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-900/5; }
+  .input { @apply w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-navy aria-invalid:border-red-600; }
+  /* Unfilled company details are highlighted so none slip through to launch. */
+  .ph { @apply rounded bg-amber-400/20 px-1 text-inherit; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise .8s ease-out both; }
+  @supports (animation-timeline: view()) {
+    .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+  }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }

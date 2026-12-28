@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "solar-inverters",
+    "name": "Solar Inverters",
+    "description": "Convert solar panel output into usable AC power."
+  },
+  {
+    "slug": "hybrid-inverters",
+    "name": "Hybrid Inverters",
+    "description": "Manage solar, battery and grid power in one unit."
+  },
+  {
+    "slug": "off-grid-inverters",
+    "name": "Off-Grid Inverters",
+    "description": "Power sites that are not connected to the utility grid."
+  },
+  {
+    "slug": "grid-tied-inverters",
+    "name": "Grid-Tied Inverters",
+    "description": "Feed solar generation into a utility-connected system."
+  },
+  {
+    "slug": "battery-energy-storage-systems",
+    "name": "Battery Energy Storage Systems",
+    "description": "Integrated storage for commercial and community loads."
+  },
+  {
+    "slug": "lithium-batteries",
+    "name": "Lithium Batteries",
+    "description": "Modular battery packs for backup and daily cycling."
+  },
+  {
+    "slug": "solar-power-systems",
+    "name": "Solar Power Systems",
+    "description": "Complete packages of panels, inversion, storage and protection."
+  },
+  {
+    "slug": "energy-management-solutions",
+    "name": "Energy Management Solutions",
+    "description": "Monitor, control and optimise how energy is used."
+  }
+]
