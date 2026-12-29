@@ -5,6 +5,7 @@ export const blanks: Record<string, unknown> = {
   values: { title: "", text: "" },
   reasons: { title: "", text: "" },
   impact: { title: "", text: "" },
+  story: { title: "", text: "" },
   points: { title: "", text: "" },
   overview: { title: "", text: "", note: "" },
   items: { slug: "", name: "", description: "" },
@@ -21,7 +22,8 @@ export const isLink = (key: string) => ["url", "logo", "favicon", "mapEmbedUrl",
 export function conform(template: unknown, value: unknown, key = ""): unknown {
   if (typeof template === "string") {
     if (typeof value !== "string") return template;
-    const v = value.slice(0, 20_000);
+    // Text pasted from Word carries vertical tabs for line breaks.
+    const v = value.slice(0, 20_000).replace(/\r\n|[\u000b\u2028]/g, "\n").replace(/\n\s*\n\s*\n/g, "\n\n").trim();
     // Only site paths and https links, so nobody can plant a script link.
     if (isLink(key) && v && !/^(\/(?!\/)|https:\/\/)/.test(v.trim())) return template;
     return isLink(key) ? v.trim() : v;

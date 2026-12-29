@@ -66,10 +66,23 @@
     "about": {
       "eyebrow": "Who we are",
       "title": "An energy technology company built around dependable power.",
-      "text": "AIS works on inverter, energy storage and solar power solutions for homes, businesses and communities.",
-      "history": "[Add your company history: when and where you were founded, what you make or supply, and who you serve.]",
+      "text": "AIS is a power electronics and energy solutions startup focused on designing and developing portable power systems, energy storage solutions and solar energy mobility technologies.",
       "image": "/images/solar-installation.svg"
     },
+    "story": [
+      {
+        "title": "Our history",
+        "text": "AIS started as a student-led startup and research centre at the University of Nigeria, Nsukka, focused on practical engineering research, innovation and product development. Over time, our research and development revealed an opportunity to address everyday energy challenges, inspiring our move into accessible, practical energy solutions."
+      },
+      {
+        "title": "When and where we were founded",
+        "text": "AIS was founded in 2024 at the University of Nigeria, Nsukka (UNN), Nigeria."
+      },
+      {
+        "title": "What we make and who we serve",
+        "text": "We develop and supply compact, portable energy generation and storage solutions for everyday, small-scale power needs, serving students, small businesses, offices and mobile professionals who need reliable, convenient access to electricity."
+      }
+    ],
     "mission": {
       "title": "Our Mission",
       "text": "To make reliable, efficient and sustainable power accessible to businesses and communities."
@@ -144,9 +157,18 @@
       "primaryButton": "Explore Investment Opportunities",
       "secondaryButton": "Contact Investor Relations",
       "points": [
-        { "title": "Investment opportunities", "text": "Learn how we intend to create value and request our investor deck." },
-        { "title": "Strategic partnerships", "text": "Work with us as a distributor, installer, technology or finance partner." },
-        { "title": "Stakeholder engagement", "text": "Find announcements and documents as they are published, or ask us directly." }
+        {
+          "title": "Investment opportunities",
+          "text": "Learn how we intend to create value and request our investor deck."
+        },
+        {
+          "title": "Strategic partnerships",
+          "text": "Work with us as a distributor, installer, technology or finance partner."
+        },
+        {
+          "title": "Stakeholder engagement",
+          "text": "Find announcements and documents as they are published, or ask us directly."
+        }
       ]
     }
   },

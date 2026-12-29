@@ -22,7 +22,7 @@
   .wrap { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
   .section { @apply py-20 sm:py-28; }
   .eyebrow { @apply mb-3 text-sm font-bold uppercase tracking-[0.16em] text-leaf; }
-  .h2 { @apply text-3xl font-extrabold sm:text-4xl lg:text-5xl; }
+  .h2 { @apply text-2xl font-extrabold sm:text-3xl lg:text-4xl; }
   .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors disabled:opacity-60; }
   .btn-primary { @apply bg-electric text-white hover:bg-[#0f52b0]; }
   .btn-outline { @apply border border-slate-300 text-navy hover:border-navy; }

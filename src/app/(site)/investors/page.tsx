@@ -32,9 +32,9 @@ export default async function Investors() {
       <section id="why-invest" className="section bg-mist">
         <div className="wrap">
           <Heading eyebrow="Investment case" title={c.caseTitle} />
-          <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className={`mt-12 grid gap-6 ${c.reasons.length > 1 ? "sm:grid-cols-2 lg:grid-cols-3" : "max-w-3xl"}`}>
             {c.reasons.map(({ title, text }, i) => { const Icon = icons[i % icons.length]; return (
-              <li key={title} className="card reveal"><Icon className="size-8 text-electric" aria-hidden /><h3 className="mt-5 text-lg font-bold">{title}</h3><p className="mt-2 text-sm leading-relaxed">{text}</p></li>
+              <li key={title} className="card reveal"><Icon className="size-8 text-electric" aria-hidden /><h3 className="mt-5 text-lg font-bold">{title}</h3><p className="mt-2 whitespace-pre-line text-sm leading-relaxed">{text}</p></li>
             ); })}
           </ul>
           <p className="mt-8 rounded-xl border border-slate-200 bg-white p-6"><strong className="text-navy">Key financial and operating figures:</strong> <T>{c.figures}</T></p>
