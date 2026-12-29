@@ -57,12 +57,13 @@ function Field({ name, value, onChange, label }: Props) {
   if (Array.isArray(value)) {
     const locked = fixed.has(name);
     const move = (i: number, by: number) => { const next = [...value]; [next[i], next[i + by]] = [next[i + by], next[i]]; onChange(next); };
-    const small = "rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-semibold disabled:opacity-40";
+    const small = "rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold disabled:opacity-40";
     return (
       <fieldset className="space-y-3">
-        <legend className="mb-2 font-display text-lg font-bold text-navy">{label}</legend>
+        <legend className="panel-title mb-3">{label}</legend>
         {value.map((item, i) => (
-          <div key={i} className="space-y-3 rounded-xl border border-slate-200 p-4">
+          <div key={i} className="space-y-3 rounded-xl border border-slate-200 bg-slate-50/60 p-4">
+            <p className="text-xs font-bold uppercase tracking-wide text-slate-500">Item {i + 1}</p>
             {typeof item === "object" && !Array.isArray(item) && Object.entries(item).map(([k, v]) =>
               // Documents have a file to upload; social links are ordinary addresses.
               k === "url" && name === "documents"
@@ -83,7 +84,7 @@ function Field({ name, value, onChange, label }: Props) {
   }
   return (
     <fieldset className="space-y-4">
-      {label && <legend className="mb-2 font-display text-lg font-bold text-navy">{label}</legend>}
+      <legend className="panel-title mb-3">{label}</legend>
       {Object.entries(value).map(([k, v]) => <Field key={k} name={k} label={title(k)} value={v} onChange={(nv) => onChange({ ...value, [k]: nv })} />)}
     </fieldset>
   );
@@ -101,12 +102,25 @@ export default function Editor({ section, initial }: { section: string; initial:
       setStatus({ ok: true, message: "Saved. The website is updated." });
     } catch { setStatus({ ok: false, message: "Could not save. Please try again." }); }
   });
+  // Plain fields share one card; each list or group gets its own.
+  const change = (v: Value) => { setData(v); setStatus(null); };
+  const entries = Object.entries(data as { [k: string]: Value });
+  const set = (k: string) => (v: Value) => change({ ...(data as { [k: string]: Value }), [k]: v });
+  const plain = entries.filter(([, v]) => typeof v === "string");
   return (
-    <form onSubmit={(e) => { e.preventDefault(); save(); }} className="space-y-6 rounded-2xl bg-white p-6 sm:p-8">
-      <Field name="" label="" value={data} onChange={(v) => { setData(v); setStatus(null); }} />
-      <div className="sticky bottom-0 border-t border-slate-200 bg-white py-4">
-        {status && <p role="status" className={`mb-3 rounded-lg p-3 text-sm ${status.ok ? "bg-emerald-50 text-emerald-900" : "bg-red-50 text-red-900"}`}>{status.message}</p>}
+    <form onSubmit={(e) => { e.preventDefault(); save(); }} className="space-y-5">
+      {plain.length > 0 && (
+        <div className="panel space-y-4 p-5 sm:p-7">
+          <p className="panel-title">General</p>
+          {plain.map(([k, v]) => <Field key={k} name={k} label={title(k)} value={v} onChange={set(k)} />)}
+        </div>
+      )}
+      {entries.filter(([, v]) => typeof v !== "string").map(([k, v]) => (
+        <div key={k} className="panel p-5 sm:p-7"><Field name={k} label={title(k)} value={v} onChange={set(k)} /></div>
+      ))}
+      <div className="panel sticky bottom-3 z-10 flex flex-wrap items-center gap-4 p-4 shadow-lg">
         <button className="btn btn-primary" disabled={busy}>{busy ? "Saving…" : "Save changes"}</button>
+        {status && <p role="status" className={`min-w-0 flex-1 rounded-lg p-3 text-sm font-semibold ${status.ok ? "bg-emerald-50 text-emerald-900" : "bg-red-50 text-red-900"}`}>{status.message}</p>}
       </div>
     </form>
   );

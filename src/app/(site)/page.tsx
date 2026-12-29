@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BatteryCharging, Gauge, Handshake, Leaf, Lightbulb, PlugZap, ShieldCheck, Sun, Wrench } from "lucide-react";
+import InvestorBand from "@/components/InvestorBand";
 import { Heading, T } from "@/components/ui";
 import ProductCard from "@/components/ProductCard";
 import { getContent, getSettings } from "@/lib/content";
@@ -107,6 +108,8 @@ export default async function Home() {
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{featured.map((p) => <ProductCard key={p.slug} product={p} />)}</div>
         </div>
       </section>
+
+      <InvestorBand content={c.investor} />
     </>
   );
 }

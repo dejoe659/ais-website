@@ -3,6 +3,7 @@ import Link from "next/link";
 import { startTransition, useActionState, type FormEvent } from "react";
 import type { Category, Product } from "@/lib/products";
 import { deleteProduct, saveProduct } from "../../../actions";
+import PageTitle from "../../PageTitle";
 
 export default function ProductForm({ product: p, categories }: { product?: Product; categories: Category[] }) {
   const [state, action, busy] = useActionState(saveProduct, {});
@@ -21,12 +22,16 @@ export default function ProductForm({ product: p, categories }: { product?: Prod
     </label>
   );
 
+  const card = "panel space-y-5 p-5 sm:p-7";
+
   return (
     <div className="max-w-3xl">
-      <Link href="/admin" className="text-sm underline">Back to products</Link>
-      <h1 className="mt-3 text-3xl font-extrabold">{p ? "Edit product" : "Add product"}</h1>
-      <form onSubmit={submit} className="mt-6 space-y-6 rounded-2xl bg-white p-6 sm:p-8">
+      <Link href="/admin" className="mb-3 inline-block text-sm font-semibold text-electric hover:underline">← Products</Link>
+      <PageTitle title={p ? "Edit product" : "Add product"} about={p ? p.name : "Fill in the details below, then save."} />
+      <form onSubmit={submit} className="space-y-5">
         <input type="hidden" name="original" value={p?.slug ?? ""} />
+        <div className={card}>
+        <p className="panel-title">Basic details</p>
         <label className="block text-sm font-semibold text-navy">Name
           <input name="name" required defaultValue={p?.name} className="input mt-1.5" />
         </label>
@@ -41,16 +46,25 @@ export default function ProductForm({ product: p, categories }: { product?: Prod
           </select>
         </label>
         {area("summary", "Short description", p?.summary ?? "", "Shown on the product card.", 2)}
+        </div>
+        <div className={card}>
+        <p className="panel-title">Description and specifications</p>
         {area("overview", "Overview", p?.overview.join("\n") ?? "", "One paragraph per line.")}
         {area("specifications", "Technical specifications", p?.specifications.map((s) => `${s.label}: ${s.value}`).join("\n") ?? "", "One per line, as Name: value. The first three appear on the card.", 7)}
         {area("features", "Features and benefits", p?.features.map((f) => `${f.title}: ${f.text}`).join("\n") ?? "", "One per line, as Title: description.")}
         {area("applications", "Applications", p?.applications.join("\n") ?? "", "One per line.", 4)}
+        </div>
+        <div className={card}>
+        <p className="panel-title">Photos</p>
         {area("images", "Current images", p?.images.join("\n") ?? "", "The first line is the main image. Delete a line to remove that image.", 3)}
         {p && <div className="flex flex-wrap gap-3">{p.images.map((src) => <img key={src} src={src} alt="" className="h-20 w-28 rounded-lg bg-mist object-cover" />)}</div>}
         <label className="block text-sm font-semibold text-navy">Upload photos
           <span className="block font-normal text-slate-500">JPG, PNG or WebP. Keep each save under 4 MB in total.</span>
           <input type="file" name="newImages" multiple accept="image/jpeg,image/png,image/webp" className="input mt-1.5" />
         </label>
+        </div>
+        <div className={card}>
+        <p className="panel-title">Documents</p>
         {["Product brochure", "Technical datasheet"].map((label, i) => {
           const url = p?.downloads.find((d) => d.name === label)?.url ?? "";
           return (
@@ -62,13 +76,14 @@ export default function ProductForm({ product: p, categories }: { product?: Prod
             </fieldset>
           );
         })}
-        {state.error && <p role="alert" className="rounded-lg bg-red-50 p-4 text-sm text-red-900">{state.error}</p>}
-        <button className="btn btn-primary" disabled={busy}>{busy ? "Saving…" : "Save product"}</button>
+        </div>
+        {state.error && <p role="alert" className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm font-semibold text-red-900">{state.error}</p>}
+        <div className="panel sticky bottom-3 z-10 p-4 shadow-lg"><button className="btn btn-primary" disabled={busy}>{busy ? "Saving…" : "Save product"}</button></div>
       </form>
       {p && (
         <form action={deleteProduct} className="mt-6" onSubmit={(e) => { if (!confirm(`Delete "${p.name}"? This cannot be undone.`)) e.preventDefault(); }}>
           <input type="hidden" name="slug" value={p.slug} />
-          <button className="btn border border-red-300 text-red-700 hover:bg-red-50">Delete product</button>
+          <button className="btn btn-sm border border-red-300 bg-white text-red-700 hover:bg-red-50">Delete product</button>
         </form>
       )}
     </div>

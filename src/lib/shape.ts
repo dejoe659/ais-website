@@ -5,6 +5,7 @@ export const blanks: Record<string, unknown> = {
   values: { title: "", text: "" },
   reasons: { title: "", text: "" },
   impact: { title: "", text: "" },
+  points: { title: "", text: "" },
   overview: { title: "", text: "", note: "" },
   items: { slug: "", name: "", description: "" },
   resources: { title: "", description: "", documents: [] },

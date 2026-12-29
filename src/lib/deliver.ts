@@ -38,3 +38,7 @@ export async function deliver(kind: string, data: Record<string, string>): Promi
   await appendFile(".data/submissions.jsonl", JSON.stringify(record) + "\n");
   return "saved-locally";
 }
+
+/** True when the settings needed to deliver website forms are present (values are not tested). */
+export const formEmailReady = () =>
+  Boolean((process.env.RESEND_API_KEY && process.env.FORM_FROM_EMAIL && process.env.FORM_TO_EMAIL) || process.env.FORM_WEBHOOK_URL);

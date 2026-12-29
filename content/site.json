@@ -136,7 +136,19 @@
         "text": "Smarter power electronics and energy management."
       }
     ],
-    "productsTitle": "Technology for every power need."
+    "productsTitle": "Technology for every power need.",
+    "investor": {
+      "eyebrow": "For investors and partners",
+      "title": "Investor Relations",
+      "text": "We invite potential investors, strategic partners and stakeholders to explore opportunities to engage with AIS as we work towards more reliable and sustainable power.",
+      "primaryButton": "Explore Investment Opportunities",
+      "secondaryButton": "Contact Investor Relations",
+      "points": [
+        { "title": "Investment opportunities", "text": "Learn how we intend to create value and request our investor deck." },
+        { "title": "Strategic partnerships", "text": "Work with us as a distributor, installer, technology or finance partner." },
+        { "title": "Stakeholder engagement", "text": "Find announcements and documents as they are published, or ask us directly." }
+      ]
+    }
   },
   "products": {
     "eyebrow": "Products",
