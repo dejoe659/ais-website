@@ -2,10 +2,6 @@
 
 AIS Corporate Platform – A modern corporate website with product management, investor relations, and an admin dashboard.
 
-**Logo:** put the official logo in `public/images/`, set `logo` in `src/config/site.ts`, and save a square version as `src/app/icon.png` for the browser tab.
-
-Next.js (App Router), TypeScript, Tailwind CSS, React, Lucide icons.
-
 ## Run it
 Needs Node.js 20.9 or newer.
 
@@ -15,23 +11,17 @@ Needs Node.js 20.9 or newer.
 
 Other commands: `npm run typecheck`, `npm run build`, `npm start`.
 
-## Fill in your details
-Text in [square brackets] is highlighted on the site until you replace it.
+## Editing the website
+Sign in at `/admin`:
+- **Products:** add, edit and delete products, photos and brochures.
+- **Website content:** company name, logo, browser icon, contacts, social links, map, home page, page banners,
+  categories, investor text and documents, careers, privacy and terms.
 
-| What | Where |
-| --- | --- |
-| Name, logo, contacts, social links, map, statistics | `src/config/site.ts` |
-| Investor documents | `investorResources` in `src/config/site.ts` |
-| Products and categories | `content/products.json`, `content/categories.json` |
-| Images | `public/images/` |
-| Home page wording (mission, vision, values, impact) | `src/app/(site)/page.tsx` |
-| Investor wording | `src/app/(site)/investors/page.tsx` |
-| Careers, Privacy, Terms | `src/app/(site)/careers`, `privacy`, `terms` |
-| Colours and fonts | top of `src/app/globals.css` |
-| Browser tab icon | add `src/app/icon.png` |
+Text in [square brackets] is highlighted until you replace it. Menu and footer link names, form fields,
+layout and colours are set in the code.
 
-Search the project for `[` text before launch. The descriptive wording about the company, its
-values, business model and product features is draft copy: confirm each statement is true.
+Defaults live in `content/site.json` and `content/products.json`. Saved edits are stored in the database
+and take priority over those files.
 
 ## Products and the admin dashboard
 Without a database, products come from `content/products.json`.
@@ -50,7 +40,6 @@ Notes:
 - Uploaded files are stored in the database. For a large media library, move them to object storage.
   Files stay stored after you remove them from a product.
 - There is one shared password. Changing it signs everyone out. Sign-in attempts are limited per server.
-- Categories are still edited in `content/categories.json`.
 
 ## Forms
 Contact, quote and investor deck forms are checked in the browser and on the server.

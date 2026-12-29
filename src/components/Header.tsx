@@ -12,7 +12,7 @@ const links = [
   { href: "/contact", label: "Contact" },
 ];
 
-export default function Header() {
+export default function Header({ name, logo }: { name: string; logo: string }) {
   const path = usePathname();
   const [open, setOpen] = useState(false);
   useEffect(() => setOpen(false), [path]);
@@ -26,7 +26,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="wrap flex h-18 items-center justify-between gap-4">
-        <Logo />
+        <Logo name={name} src={logo} />
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex gap-8">
             {links.map((l) => (

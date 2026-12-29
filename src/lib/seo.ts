@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { site } from "@/config/site";
+import { getSettings } from "./content";
 
-export function meta(title: string, description: string, path: string): Metadata {
+export async function meta(title: string, description: string, path: string): Promise<Metadata> {
+  const { name } = await getSettings();
   return {
     title, description, alternates: { canonical: path },
-    openGraph: { title: `${title} | ${site.name}`, description, url: path, siteName: site.name, type: "website", images: ["/opengraph-image"] },
+    openGraph: { title: `${title} | ${name}`, description, url: path, siteName: name, type: "website", images: ["/opengraph-image"] },
   };
 }

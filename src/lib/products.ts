@@ -3,7 +3,7 @@ import { cache } from "react";
 import { z } from "zod";
 import { db, hasDatabase } from "./db";
 import productData from "@content/products.json";
-import categoryData from "@content/categories.json";
+import { getContent } from "./content";
 
 /**
  * The only place the site reads catalogue data. To move to a database or CMS,
@@ -28,11 +28,8 @@ export type Product = z.infer<typeof productSchema>;
 export type Category = z.infer<typeof categorySchema>;
 
 // Parsed at build time, so a typo in the JSON fails the build instead of breaking the live site.
-const categories = z.array(categorySchema).parse(categoryData);
 const products = z.array(productSchema).superRefine((list, ctx) => {
   list.forEach((p, i) => {
-    if (!categories.some((c) => c.slug === p.category))
-      ctx.addIssue({ code: "custom", message: `Unknown category "${p.category}"`, path: [i, "category"] });
     if (list.findIndex((o) => o.slug === p.slug) !== i)
       ctx.addIssue({ code: "custom", message: `Duplicate slug "${p.slug}"`, path: [i, "slug"] });
   });
@@ -41,7 +38,7 @@ const products = z.array(productSchema).superRefine((list, ctx) => {
 /** Database when DATABASE_URL is set (managed at /admin), otherwise the JSON file. */
 const allProducts = cache(async (): Promise<Product[]> => {
   if (!hasDatabase) return products;
-  const pool = await db(products);
+  const pool = await db();
   const { rows } = await pool.query("SELECT data FROM products ORDER BY position, slug");
   return rows.flatMap((r) => {
     const parsed = productSchema.safeParse(r.data);
@@ -49,7 +46,9 @@ const allProducts = cache(async (): Promise<Product[]> => {
   });
 });
 
-export async function getCategories() { return categories; }
+export async function getCategories(): Promise<Category[]> {
+  return (await getContent("categories")).items.filter((c) => categorySchema.safeParse(c).success);
+}
 export async function getProducts(category?: string) {
   const all = await allProducts();
   return category ? all.filter((p) => p.category === category) : all;

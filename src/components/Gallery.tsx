@@ -7,7 +7,7 @@ export default function Gallery({ images, name }: { images: string[]; name: stri
   return (
     <div>
       <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-mist">
-        <Image src={images[active]} alt={`${name}, illustration ${active + 1} of ${images.length}`} fill preload sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+        <Image src={images[active]} alt={`${name}, image ${active + 1} of ${images.length}`} fill preload sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
       </div>
       {images.length > 1 && (
         <div className="mt-4 flex flex-wrap gap-3">

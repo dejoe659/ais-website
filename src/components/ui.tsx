@@ -1,19 +1,18 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { site } from "@/config/site";
 
 /** Renders text, highlighting [placeholders]. */
 export function T({ children }: { children: string }) {
   return <>{children.split(/(\[[^\]]*\])/).map((part, i) => part.startsWith("[") ? <mark key={i} className="ph">{part}</mark> : part)}</>;
 }
 
-export function Logo({ light = false }: { light?: boolean }) {
+export function Logo({ name, src, light = false }: { name: string; src: string; light?: boolean }) {
   return (
-    <Link href="/" className={`flex items-center gap-2.5 font-display text-lg font-extrabold ${light ? "text-white" : "text-navy"}`}>
-      {site.logo
+    <Link href="/" className={`flex items-center font-display text-lg font-extrabold ${light ? "text-white" : "text-navy"}`}>
+      {src
         // Height is fixed and width follows the file, so the logo is never stretched.
-        ? <img src={site.logo} alt={site.name} className={`h-10 w-auto ${light ? "rounded bg-white p-1" : ""}`} />
-        : <span className="text-2xl tracking-wide">{site.name}</span>}
+        ? <img src={src} alt={name} className={light ? "h-16 w-auto rounded-lg bg-white p-2" : "h-11 w-auto"} />
+        : <span className="text-2xl tracking-wide">{name}</span>}
     </Link>
   );
 }

@@ -2,15 +2,20 @@ import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/manrope";
 import "./globals.css";
-import { site } from "@/config/site";
+import { siteUrl } from "@/config/site";
+import { getSettings } from "@/lib/content";
 
-export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
-  title: { default: `${site.name} | ${site.tagline}`, template: `%s | ${site.name}` },
-  description: site.description,
-  openGraph: { siteName: site.name, type: "website" },
-  twitter: { card: "summary_large_image" },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const s = await getSettings();
+  return {
+    metadataBase: new URL(siteUrl),
+    title: { default: `${s.name} | ${s.tagline}`, template: `%s | ${s.name}` },
+    description: s.description,
+    icons: s.favicon ? { icon: s.favicon, apple: s.favicon } : undefined,
+    openGraph: { siteName: s.name, type: "website" },
+    twitter: { card: "summary_large_image" },
+  };
+}
 export const viewport: Viewport = { themeColor: "#081a34" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

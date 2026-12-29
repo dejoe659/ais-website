@@ -4,7 +4,7 @@ import { Check, ChevronRight, Download, FileText } from "lucide-react";
 import Gallery from "@/components/Gallery";
 import ProductCard from "@/components/ProductCard";
 import { T } from "@/components/ui";
-import { site } from "@/config/site";
+import { siteUrl } from "@/config/site";
 import { getCategories, getProduct, getProducts, getRelated } from "@/lib/products";
 import { meta } from "@/lib/seo";
 
@@ -19,10 +19,10 @@ export async function generateMetadata({ params }: Props) {
 export default async function ProductPage({ params }: Props) {
   const product = await getProduct((await params).slug);
   if (!product) notFound();
-  const category = (await getCategories()).find((c) => c.slug === product.category)!;
+  const category = (await getCategories()).find((c) => c.slug === product.category) ?? { slug: "", name: "Products" };
   const related = await getRelated(product);
   const quote = `/quote?product=${product.slug}`;
-  const jsonLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["Products", "/products"], [category.name, `/products/category/${category.slug}`], [product.name, `/products/${product.slug}`]].map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: new URL(path, site.url).href })) };
+  const jsonLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["Products", "/products"], [category.name, `/products/category/${category.slug}`], [product.name, `/products/${product.slug}`]].map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: new URL(path, siteUrl).href })) };
 
   return (
     <>

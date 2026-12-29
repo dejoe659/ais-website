@@ -5,6 +5,8 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { checkPassword, endSession, requireAdmin, startSession } from "@/lib/auth";
 import { db } from "@/lib/db";
+import { defaultsFor, sections, type Section } from "@/lib/content";
+import { conform } from "@/lib/shape";
 import { getCategories, getProducts, productSchema } from "@/lib/products";
 
 export type State = { error?: string };
@@ -110,4 +112,45 @@ export async function deleteProduct(form: FormData) {
   await (await db()).query("DELETE FROM products WHERE slug = $1", [String(form.get("slug"))]);
   refresh();
   redirect("/admin?deleted=1");
+}
+
+export async function uploadFile(form: FormData): Promise<{ url?: string; error?: string }> {
+  await requireAdmin();
+  const file = form.get("file");
+  if (!(file instanceof File) || !file.size) return { error: "Choose a file." };
+  if (file.size > 3_900_000) return { error: "The file must be smaller than 3.9 MB." };
+  try {
+    return { url: await upload(file, form.get("kind") === "pdf" ? "pdf" : "image") };
+  } catch (e) {
+    return { error: e instanceof Error && e.message.includes(": use ") ? e.message : "Upload failed. Please try again." };
+  }
+}
+
+export async function saveContent(key: string, value: unknown): Promise<{ error?: string; data?: unknown }> {
+  await requireAdmin();
+  if (!sections.includes(key as Section)) return { error: "Unknown section." };
+  const map = (value as { mapEmbedUrl?: unknown })?.mapEmbedUrl;
+  // Accept Google's whole <iframe> snippet as well as the bare address.
+  if (typeof map === "string" && map.includes("<iframe")) (value as { mapEmbedUrl: string }).mapEmbedUrl = map.match(/src="([^"]+)"/)?.[1] ?? "";
+  const data = conform(defaultsFor(key as Section), value) as Record<string, unknown>;
+
+  if (key === "categories") {
+    const items = data.items as { slug: string; name: string }[];
+    for (const c of items) {
+      c.name = c.name.trim();
+      c.slug = (c.slug || c.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      if (!c.name || !c.slug) return { error: "Every category needs a name." };
+    }
+    if (new Set(items.map((c) => c.slug)).size !== items.length) return { error: "Two categories have the same web address." };
+    const orphan = (await getProducts()).find((p) => !items.some((c) => c.slug === p.category));
+    if (orphan) return { error: `"${orphan.name}" still uses a category you removed or renamed. Move that product first.` };
+  }
+  try {
+    await (await db()).query("INSERT INTO content (key, data) VALUES ($1, $2) ON CONFLICT (key) DO UPDATE SET data = $2, updated_at = now()", [key, JSON.stringify(data)]);
+  } catch (e) {
+    console.error("Saving content failed:", e instanceof Error ? e.message : e);
+    return { error: "Could not save. Please try again." };
+  }
+  refresh();
+  return { data };
 }

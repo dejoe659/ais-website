@@ -1,0 +1,364 @@
+{
+  "settings": {
+    "name": "AIS",
+    "tagline": "Inverter & renewable energy solutions",
+    "description": "Inverter, energy storage and solar power solutions designed to make reliable, efficient and sustainable power accessible to businesses and communities.",
+    "logo": "/images/ais-logo.png",
+    "favicon": "/images/ais-icon.png",
+    "address": "[Office street address, city, country]",
+    "email": "vichechiemerie001@gmail.com",
+    "phone": "08138053303",
+    "whatsapp": "08138053303",
+    "whatsappMessage": "Hello AIS, I would like to make an enquiry about your company and services.",
+    "hours": "[Office opening hours]",
+    "mapEmbedUrl": "",
+    "social": [
+      {
+        "label": "LinkedIn",
+        "url": ""
+      },
+      {
+        "label": "X",
+        "url": ""
+      },
+      {
+        "label": "Facebook",
+        "url": ""
+      },
+      {
+        "label": "Instagram",
+        "url": ""
+      },
+      {
+        "label": "YouTube",
+        "url": ""
+      }
+    ]
+  },
+  "home": {
+    "headline": "Powering a Smarter, More Sustainable Future.",
+    "heroText": "We deliver innovative inverter and energy storage solutions designed to make reliable, efficient, and sustainable power accessible to businesses and communities.",
+    "heroImage": "/images/hero.svg",
+    "primaryButton": "Explore Our Products",
+    "secondaryButton": "Learn About Our Company",
+    "stats": [
+      {
+        "value": "[00]",
+        "unit": "years",
+        "label": "Of experience"
+      },
+      {
+        "value": "[000]",
+        "unit": "MW",
+        "label": "Installed capacity"
+      },
+      {
+        "value": "[0,000]",
+        "unit": "",
+        "label": "Customers served"
+      },
+      {
+        "value": "[00]",
+        "unit": "",
+        "label": "Countries reached"
+      }
+    ],
+    "about": {
+      "eyebrow": "Who we are",
+      "title": "An energy technology company built around dependable power.",
+      "text": "AIS works on inverter, energy storage and solar power solutions for homes, businesses and communities.",
+      "history": "[Add your company history: when and where you were founded, what you make or supply, and who you serve.]",
+      "image": "/images/solar-installation.svg"
+    },
+    "mission": {
+      "title": "Our Mission",
+      "text": "To make reliable, efficient and sustainable power accessible to businesses and communities."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "A future where clean, dependable energy is within everyone's reach."
+    },
+    "valuesTitle": "Our Core Values",
+    "values": [
+      {
+        "title": "Reliability",
+        "text": "Power solutions people can depend on."
+      },
+      {
+        "title": "Innovation",
+        "text": "Better ways to generate, store and manage energy."
+      },
+      {
+        "title": "Sustainability",
+        "text": "Decisions made with the long term in mind."
+      },
+      {
+        "title": "Integrity",
+        "text": "Clear information and commitments we keep."
+      }
+    ],
+    "reasonsTitle": "Why Choose Us",
+    "reasons": [
+      {
+        "title": "Complete solutions",
+        "text": "Inverters, storage, solar and energy management from one partner."
+      },
+      {
+        "title": "Designed around your load",
+        "text": "Systems sized to how you actually use power."
+      },
+      {
+        "title": "Support beyond the sale",
+        "text": "Guidance on installation, operation and maintenance."
+      }
+    ],
+    "impactTitle": "Progress you can power.",
+    "impactIntro": "Where our work is aimed: cleaner generation, dependable supply and smarter use of energy.",
+    "impact": [
+      {
+        "title": "Renewable energy adoption",
+        "text": "Making solar practical for more homes, businesses and communities."
+      },
+      {
+        "title": "Reliable electricity",
+        "text": "Storage and backup that keep essential loads running."
+      },
+      {
+        "title": "Energy efficiency",
+        "text": "Visibility and control that reduce wasted energy."
+      },
+      {
+        "title": "Environmental sustainability",
+        "text": "Helping customers rely less on fuel-burning generation."
+      },
+      {
+        "title": "Technological innovation",
+        "text": "Smarter power electronics and energy management."
+      }
+    ],
+    "productsTitle": "Technology for every power need."
+  },
+  "products": {
+    "eyebrow": "Products",
+    "title": "Inverters, storage and energy solutions.",
+    "intro": "Browse by category, compare key specifications and request a quote."
+  },
+  "categories": {
+    "items": [
+      {
+        "slug": "solar-inverters",
+        "name": "Solar Inverters",
+        "description": "Convert solar panel output into usable AC power."
+      },
+      {
+        "slug": "hybrid-inverters",
+        "name": "Hybrid Inverters",
+        "description": "Manage solar, battery and grid power in one unit."
+      },
+      {
+        "slug": "off-grid-inverters",
+        "name": "Off-Grid Inverters",
+        "description": "Power sites that are not connected to the utility grid."
+      },
+      {
+        "slug": "grid-tied-inverters",
+        "name": "Grid-Tied Inverters",
+        "description": "Feed solar generation into a utility-connected system."
+      },
+      {
+        "slug": "battery-energy-storage-systems",
+        "name": "Battery Energy Storage Systems",
+        "description": "Integrated storage for commercial and community loads."
+      },
+      {
+        "slug": "lithium-batteries",
+        "name": "Lithium Batteries",
+        "description": "Modular battery packs for backup and daily cycling."
+      },
+      {
+        "slug": "solar-power-systems",
+        "name": "Solar Power Systems",
+        "description": "Complete packages of panels, inversion, storage and protection."
+      },
+      {
+        "slug": "energy-management-solutions",
+        "name": "Energy Management Solutions",
+        "description": "Monitor, control and optimise how energy is used."
+      }
+    ]
+  },
+  "investors": {
+    "eyebrow": "Investor Relations",
+    "title": "Building the infrastructure for cleaner, reliable power.",
+    "intro": "Information for prospective investors, shareholders and business partners.",
+    "overviewTitle": "How we intend to create value.",
+    "overview": [
+      {
+        "title": "Business model",
+        "text": "We aim to earn revenue by supplying inverter, storage and solar solutions and related services.",
+        "note": "[Describe actual revenue streams, sales channels and customer segments.]"
+      },
+      {
+        "title": "Market opportunities",
+        "text": "Demand for dependable and cleaner power creates room for solar, storage and energy management.",
+        "note": "[Name target markets and cite verified, dated market data.]"
+      },
+      {
+        "title": "Growth strategy",
+        "text": "Broaden the product range, deepen partner channels and strengthen after-sales support.",
+        "note": "[Add approved priorities, milestones and timelines.]"
+      },
+      {
+        "title": "Long-term vision",
+        "text": "To be a trusted name in clean, reliable energy technology.",
+        "note": "[Add leadership's long-term objectives.]"
+      }
+    ],
+    "caseTitle": "Why Invest in Us?",
+    "reasons": [
+      {
+        "title": "Growing renewable energy market",
+        "text": "Interest in solar and storage is rising as users look for cleaner, more dependable power."
+      },
+      {
+        "title": "Innovative energy technology",
+        "text": "A focus on efficient power conversion, storage and intelligent control."
+      },
+      {
+        "title": "Scalable business model",
+        "text": "A modular range that can serve homes, businesses and larger projects."
+      },
+      {
+        "title": "Sustainability and environmental impact",
+        "text": "Products that support the shift away from fuel-burning generation."
+      },
+      {
+        "title": "Long-term growth opportunities",
+        "text": "Room to expand into new markets, segments and services."
+      },
+      {
+        "title": "Strategic partnerships",
+        "text": "Openness to working with distributors, installers, technology and finance partners."
+      }
+    ],
+    "figures": "[Add only audited or approved figures, with their reporting period.]",
+    "disclaimer": "This page is for general information. It is not an offer to sell or a solicitation to buy securities, and forward-looking statements are not guarantees of future results.",
+    "deckText": "Tell us about yourself and your interest. The team will review your request before sharing materials.",
+    "resources": [
+      {
+        "title": "Investor presentations",
+        "description": "Company overview and strategy presentations.",
+        "documents": []
+      },
+      {
+        "title": "Annual reports",
+        "description": "Yearly reviews of the business.",
+        "documents": []
+      },
+      {
+        "title": "Financial statements",
+        "description": "Published financial statements.",
+        "documents": []
+      },
+      {
+        "title": "Company announcements",
+        "description": "News and notices for stakeholders.",
+        "documents": []
+      },
+      {
+        "title": "Corporate governance",
+        "description": "Policies, charters and board information.",
+        "documents": []
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about your power needs.",
+    "intro": "Choose the enquiry that fits, or send us a message.",
+    "enquiries": [
+      {
+        "title": "Business enquiries",
+        "text": "Projects, procurement and general business."
+      },
+      {
+        "title": "Product enquiries",
+        "text": "Sizing, specifications and availability."
+      },
+      {
+        "title": "Partnerships",
+        "text": "Distribution, installation and technology partners."
+      },
+      {
+        "title": "Investor enquiries",
+        "text": "Investors, shareholders and lenders."
+      }
+    ]
+  },
+  "careers": {
+    "eyebrow": "Careers",
+    "title": "Help build a more sustainable energy future.",
+    "intro": "We are interested in people who care about reliable, clean power.",
+    "noRoles": "[List current vacancies here, or state that there are none at present.]",
+    "roles": []
+  },
+  "legal": {
+    "effective": "[Effective date]. Draft template: have a qualified lawyer review it before launch.",
+    "privacy": [
+      {
+        "heading": "Who we are",
+        "text": "{name}, {address}."
+      },
+      {
+        "heading": "What we collect",
+        "text": "Details you submit through our forms, such as your name, email address, phone number, organisation and message. Our hosting provider may also record technical data such as IP addresses."
+      },
+      {
+        "heading": "Why we use it",
+        "text": "To respond to your enquiry, prepare quotes, handle investor requests and protect the website against abuse. [State the legal basis that applies.]"
+      },
+      {
+        "heading": "Sharing",
+        "text": "With service providers that host the site or deliver messages for us. [List providers and any international transfers.]"
+      },
+      {
+        "heading": "Retention",
+        "text": "[State how long submissions are kept.]"
+      },
+      {
+        "heading": "Your rights",
+        "text": "You may ask to access, correct or delete your information by writing to {email}. [Name the applicable data protection law and regulator.]"
+      },
+      {
+        "heading": "Cookies",
+        "text": "This website as built sets no analytics or advertising cookies. Update this section if you add any, including through an embedded map."
+      }
+    ],
+    "terms": [
+      {
+        "heading": "Use of this website",
+        "text": "This website is operated by {name}. Use it lawfully and do not attempt to disrupt it."
+      },
+      {
+        "heading": "Product information",
+        "text": "Content is for general information. Specifications may change and are confirmed only in a written quotation or contract."
+      },
+      {
+        "heading": "Quotes and orders",
+        "text": "Submitting a form does not create a contract."
+      },
+      {
+        "heading": "Investor information",
+        "text": "Nothing on this website is an offer or solicitation to buy or sell securities, or financial advice."
+      },
+      {
+        "heading": "Intellectual property",
+        "text": "Content on this website may not be reproduced without permission."
+      },
+      {
+        "heading": "Liability and governing law",
+        "text": "[Add limitation of liability and governing law.]"
+      }
+    ]
+  }
+}
