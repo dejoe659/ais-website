@@ -56,6 +56,15 @@ Never prefix a secret with `NEXT_PUBLIC_`, and never commit `.env.local`.
 Spam protection is a hidden field and a simple per-server rate limit. For heavier traffic add
 your host's firewall rules or a CAPTCHA.
 
+## Install as an app and offline use
+The site is a progressive web app: visitors can add it to their home screen. Pages they have opened stay
+readable offline, others show an offline page with your contacts. The admin area is never cached.
+
+## Resend webhook (optional)
+Not needed to send form emails. To log delivery problems, add a webhook in Resend pointing at
+`https://your-domain/api/webhooks/resend`, choose the email events, copy its signing secret into
+`RESEND_WEBHOOK_SECRET` and redeploy.
+
 ## Deploy on Vercel
 1. Push the folder to a GitHub repository.
 2. In Vercel choose **Add New > Project** and import it.

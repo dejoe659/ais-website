@@ -20,12 +20,12 @@ export default async function Footer() {
           {columns.map((c) => (
             <div key={c.title}>
               <p className="mb-4 font-display text-base font-bold text-white">{c.title}</p>
-              <ul className="space-y-3">{c.links.map(([label, href]) => <li key={href}><Link href={href} className="hover:text-white">{label}</Link></li>)}</ul>
+              <ul className="space-y-1">{c.links.map(([label, href]) => <li key={href}><Link href={href} className="hover:text-white">{label}</Link></li>)}</ul>
             </div>
           ))}
           <div>
             <p className="mb-4 font-display text-base font-bold text-white">Contact</p>
-            <ul className="space-y-3 break-words">
+            <ul className="space-y-1.5 break-words">
               <li className="font-semibold text-white">{s.name}</li>
               <li><Link href="/contact" className="hover:text-white">Contact Us</Link></li>
               <li><T>{s.address}</T></li>

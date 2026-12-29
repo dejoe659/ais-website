@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
   // Allows photo and brochure uploads in the admin area.
   experimental: { serverActions: { bodySizeLimit: "4mb" } },
   async headers() {
-    return [{
+    return [{ source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] }, {
       source: "/(.*)",
       headers: [
         { key: "X-Content-Type-Options", value: "nosniff" },
